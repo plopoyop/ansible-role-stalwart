@@ -243,56 +243,56 @@
         }
       }
     },
-    "podman@5.8.9": {
-      "last_modified": "2026-10-16T02:15:57Z",
-      "resolved": "github:NixOS/nixpkgs/f20cd90e28fe0403873f473b29e42662cd86e8c4#podman",
+    "podman@6.1.4": {
+      "last_modified": "2026-11-29T13:33:18Z",
+      "resolved": "github:NixOS/nixpkgs/d9479961b0aad699cf4ab2f6b5b4d8751dabeaea#podman",
       "source": "devbox-search",
-      "version": "5.8.9",
+      "version": "6.1.4",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/zp6g371nl7k2qz32s6mihphajsla5vd5-podman-5.8.9",
+              "path": "/nix/store/0wvw82dkjws4nx2fnq9zmdwkdcfl8van-podman-6.1.4",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/c7flxfrqwif402xmjhlj0r8lvvvd3g97-podman-5.8.9-man",
+              "path": "/nix/store/6kwcny0d7khsm62hbbda9yb8dq3da1lk-podman-6.1.4-man",
               "default": true
             }
           ],
-          "store_path": "/nix/store/zp6g371nl7k2qz32s6mihphajsla5vd5-podman-5.8.9"
+          "store_path": "/nix/store/0wvw82dkjws4nx2fnq9zmdwkdcfl8van-podman-6.1.4"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/9marp3fi8q5wnp0ynj4j8f5wk23yvmra-podman-5.8.9",
+              "path": "/nix/store/czflbph781mb06i3ri88539hdmbdcjbz-podman-6.1.4",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/qkscnxnhjp1qrrgnjkaz1i1zh2xc3s0b-podman-5.8.9-man",
+              "path": "/nix/store/xmzcgin71c9w5h44lp78zm9g4413kl8k-podman-6.1.4-man",
               "default": true
             }
           ],
-          "store_path": "/nix/store/9marp3fi8q5wnp0ynj4j8f5wk23yvmra-podman-5.8.9"
+          "store_path": "/nix/store/czflbph781mb06i3ri88539hdmbdcjbz-podman-6.1.4"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/4mva69zvgs5qykmqh0vkyf9lzwp16vpw-podman-5.8.9",
+              "path": "/nix/store/504mzx7nz1zljvfd7yzs1rfm3j3ixsj6-podman-6.1.4",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/rialaiicpjjbl7wvf2v466vq2kv1m974-podman-5.8.9-man",
+              "path": "/nix/store/xps8jwx6hc8i2kc8axa1vcnxilz2fhvn-podman-6.1.4-man",
               "default": true
             }
           ],
-          "store_path": "/nix/store/4mva69zvgs5qykmqh0vkyf9lzwp16vpw-podman-5.8.9"
+          "store_path": "/nix/store/504mzx7nz1zljvfd7yzs1rfm3j3ixsj6-podman-6.1.4"
         }
       }
     },
