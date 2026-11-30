@@ -6,13 +6,16 @@
       "git@2.55.0",
       "glibcLocales@2.40-66",
       "go-task@3.53.1",
-      "podman@5.8.9",
+      "podman@6.1.4",
       "prek@0.4.14",
       "python314Packages.ansible@14.3.1",
       "python314Packages.molecule@26.6.0",
       "python314Packages.molecule-plugins@25.8.12",
       "python314Packages.yamllint@1.38.0"
     ],
+    "env": {
+      "CONTAINERS_STORAGE_CONF": "${DEVBOX_PROJECT_ROOT}/devbox.d/podman/storage.conf"
+    },
     "shell": {
       "init_hook": [
         "echo 'Welcome to devbox!' > /dev/null"
