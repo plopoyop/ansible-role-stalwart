@@ -9,6 +9,7 @@
 - fix\(ci\): update renovatebot/github-action action \(v46.3.13 → v46.3.14\) [\#117](https://github.com/plopoyop/ansible-role-stalwart/pull/117) ([plopoyop](https://github.com/plopoyop))
 - feat\(ci\): update jetify-com/devbox-install-action action \(v0.15.0 → v0.16.0\) [\#116](https://github.com/plopoyop/ansible-role-stalwart/pull/116) ([plopoyop](https://github.com/plopoyop))
 - fix\(ci\): update renovatebot/github-action action \(v46.3.12 → v46.3.13\) [\#115](https://github.com/plopoyop/ansible-role-stalwart/pull/115) ([plopoyop](https://github.com/plopoyop))
+- feat\(deps\): update pre-commit hook ansible/ansible-lint \(v26.10.1 → v26.11.0\) [\#114](https://github.com/plopoyop/ansible-role-stalwart/pull/114) ([plopoyop](https://github.com/plopoyop))
 - fix\(ci\): update renovatebot/github-action action \(v46.3.10 → v46.3.12\) [\#113](https://github.com/plopoyop/ansible-role-stalwart/pull/113) ([plopoyop](https://github.com/plopoyop))
 - fix\(ci\): update renovatebot/github-action action \(v46.3.9 → v46.3.10\) [\#110](https://github.com/plopoyop/ansible-role-stalwart/pull/110) ([plopoyop](https://github.com/plopoyop))
 - fix\(ci\): update renovatebot/github-action action \(v46.3.8 → v46.3.9\) [\#107](https://github.com/plopoyop/ansible-role-stalwart/pull/107) ([plopoyop](https://github.com/plopoyop))
