@@ -18,6 +18,7 @@ Install &amp; configure stalwart email server
   - [stalwart_server_max_connections](#stalwart_server_max_connections)
   - [stalwart_service_enabled](#stalwart_service_enabled)
   - [stalwart_service_state](#stalwart_service_state)
+  - [stalwart_store_migrated](#stalwart_store_migrated)
   - [stalwart_system_group](#stalwart_system_group)
   - [stalwart_system_user](#stalwart_system_user)
   - [stalwart_version](#stalwart_version)
@@ -234,6 +235,16 @@ Stalwart service desired state
 stalwart_service_state: started
 ```
 
+### stalwart_store_migrated
+
+Set to true once the data store has been migrated with stalwart-migrate (0.16.27 to 1.x) or rolled back (1.x to 0.16.27), to allow the role to switch the installed server between 0.x and 1.x. The migrated store must be a new empty one, so stalwart_data_store must point to it.
+
+#### Default value
+
+```YAML
+stalwart_store_migrated: false
+```
+
 ### stalwart_system_group
 
 System group name to create
@@ -256,7 +267,7 @@ stalwart_system_user: stalwart
 
 ### stalwart_version
 
-Stalwart server version to install
+Stalwart server version to install. Switching an existing installation between 0.x and 1.x is refused until stalwart_store_migrated is set.
 
 #### Default value
 
