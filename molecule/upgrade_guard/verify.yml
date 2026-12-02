@@ -1,0 +1,55 @@
+---
+- name: Verify
+  hosts: all
+  gather_facts: false
+  tasks:
+    - name: "Check an upgrade to 1.x is refused without a store migration"
+      block:
+        - name: "Run the prepare tasks with a 1.x version"
+          ansible.builtin.include_role:
+            name: "plopoyop.stalwart"
+            tasks_from: "prepare.yml"
+          vars:
+            stalwart_version: "1.2.2"
+
+        - name: "Record the upgrade was not refused"
+          ansible.builtin.set_fact:
+            stalwart_guard_not_triggered: true
+      rescue:
+        - name: "Record the refused upgrade"
+          ansible.builtin.set_fact:
+            stalwart_guard_failed_task: "{{ ansible_failed_task.name }}"
+
+    - name: "Check an invalid version format is refused"
+      block:
+        - name: "Run the prepare tasks with a prefixed version"
+          ansible.builtin.include_role:
+            name: "plopoyop.stalwart"
+            tasks_from: "prepare.yml"
+          vars:
+            stalwart_version: "v1.2.2"
+
+        - name: "Record the invalid version was accepted"
+          ansible.builtin.set_fact:
+            stalwart_guard_not_triggered: true
+      rescue:
+        - name: "Record the refused version format"
+          ansible.builtin.set_fact:
+            stalwart_guard_format_msg: "{{ ansible_failed_result.msg }}"
+
+    - name: "Run the prepare tasks with a 1.x version once the store is migrated"
+      ansible.builtin.include_role:
+        name: "plopoyop.stalwart"
+        tasks_from: "prepare.yml"
+      vars:
+        stalwart_version: "1.2.2"
+        stalwart_store_migrated: true
+
+    - name: "Check the upgrade guard"
+      ansible.builtin.assert:
+        that:
+          - stalwart_guard_not_triggered is not defined
+          - stalwart_guard_failed_task == "Refuse to switch the server between 0.x and 1.x without a store migration"
+          - "'plain X.Y.Z version' in stalwart_guard_format_msg"
+        success_msg: "All assertions passed!"
+        fail_msg: "Some assertions failed!"

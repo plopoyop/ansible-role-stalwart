@@ -1,0 +1,12 @@
+---
+- name: Converge
+  hosts: all
+  gather_facts: true
+  vars:
+    stalwart_version: "0.16.27"
+    stalwart_server_hostname: "mail.example.com"
+    stalwart_default_domain: "example.com"
+  tasks:
+    - name: "Import role"
+      ansible.builtin.import_role:
+        name: "plopoyop.stalwart"

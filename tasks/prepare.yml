@@ -30,7 +30,28 @@
 
     - name: "Set current installed server version"
       ansible.builtin.set_fact:
-        stalwart_current_version: "{{ stalwart_output.stdout_lines[0] }}"
+        stalwart_current_version: "{{ stalwart_output.stdout | regex_search('[0-9]+\\.[0-9]+\\.[0-9]+') | default('', true) }}"
+
+    - name: "Refuse to switch the server between 0.x and 1.x without a store migration"
+      ansible.builtin.assert:
+        that:
+          - stalwart_current_version | length > 0
+          - stalwart_version | string is match('[0-9]+\\.[0-9]+\\.[0-9]+$')
+          - >-
+            stalwart_store_migrated | bool
+            or (stalwart_current_version is ansible.builtin.version('1.0.0', '<'))
+            == (stalwart_version | string is ansible.builtin.version('1.0.0', '<'))
+        fail_msg: >-
+          {% if stalwart_current_version | length == 0 %}Unable to read the installed Stalwart version from
+          '{{ stalwart_executable_path }} -V' (output: '{{ stalwart_output.stdout | default('') }}').
+          {% elif stalwart_version | string is not match('[0-9]+\\.[0-9]+\\.[0-9]+$') %}stalwart_version must be
+          a plain X.Y.Z version, got '{{ stalwart_version }}'.
+          {% else %}Stalwart {{ stalwart_current_version }} is installed and {{ stalwart_version }} cannot open its
+          data store. Upgrading 0.x to 1.x requires running 0.16.27 first, then migrating to a new empty store with
+          stalwart-migrate (https://stalw.art/docs/install/upgrade/from-0-16/); going back to 0.x requires the
+          rollback tool. Once done, point stalwart_data_store to the new store and set stalwart_store_migrated: true.
+          {% endif %}
+        quiet: true
 
 - name: "Check if CLI is already installed"
   ansible.builtin.stat:

@@ -20,8 +20,18 @@ stalwart_component: "stalwart" # stalwart-foundationdb
 # @var stalwart_version
 # @var stalwart_version:type: string
 # @var stalwart_version:description: >
-# Stalwart server version to install
-stalwart_version: 0.16.27
+# Stalwart server version to install. Switching an existing installation
+# between 0.x and 1.x is refused until stalwart_store_migrated is set.
+stalwart_version: "0.16.27"
+
+# @var stalwart_store_migrated
+# @var stalwart_store_migrated:type: bool
+# @var stalwart_store_migrated:description: >
+# Set to true once the data store has been migrated with stalwart-migrate
+# (0.16.27 to 1.x) or rolled back (1.x to 0.16.27), to allow the role to
+# switch the installed server between 0.x and 1.x. The migrated store must
+# be a new empty one, so stalwart_data_store must point to it.
+stalwart_store_migrated: false
 
 # @var stalwart_cli_version
 # @var stalwart_cli_version:type: string
