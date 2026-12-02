@@ -1,6 +1,6 @@
 # Changelog
 
-## [4.0.3](https://github.com/plopoyop/ansible-role-stalwart/tree/4.0.3) (2026-12-01)
+## [4.0.3](https://github.com/plopoyop/ansible-role-stalwart/tree/4.0.3) (2026-12-02)
 
 [Full Changelog](https://github.com/plopoyop/ansible-role-stalwart/compare/4.0.2...4.0.3)
 
@@ -21,6 +21,7 @@
 
 **Merged pull requests:**
 
+- feat: refuse switching the server between 0.x and 1.x without a store migration [\#120](https://github.com/plopoyop/ansible-role-stalwart/pull/120) ([plopoyop](https://github.com/plopoyop))
 - feat\(deps\): update python314packages.yamllint \(1.37.1 → 1.38.0\) [\#119](https://github.com/plopoyop/ansible-role-stalwart/pull/119) ([plopoyop](https://github.com/plopoyop))
 - fix\(deps\): update ansible-doctor \(8.4.3 → 8.4.4\) [\#118](https://github.com/plopoyop/ansible-role-stalwart/pull/118) ([plopoyop](https://github.com/plopoyop))
 - feat\(deps\)!: Update podman \(5.8.9 → 6.1.4\) [\#111](https://github.com/plopoyop/ansible-role-stalwart/pull/111) ([plopoyop](https://github.com/plopoyop))
