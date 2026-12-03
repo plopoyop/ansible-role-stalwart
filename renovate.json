@@ -5,12 +5,14 @@
   ],
   "packageRules": [
     {
+      "description": "Stay on CLI 1.x until the server is upgraded to 1.x",
       "matchDatasources": [
         "github-releases"
       ],
       "matchPackageNames": [
-        "stalwartlabs/stalwart"
-      ]
+        "stalwartlabs/cli"
+      ],
+      "allowedVersions": "<2"
     }
   ],
   "customManagers": [
@@ -25,6 +27,19 @@
       ],
       "depNameTemplate": "stalwartlabs/stalwart",
       "autoReplaceStringTemplate": "stalwart_version: {{#if quote}}\"{{newValue}}\"{{else}}{{newValue}}{{/if}}",
+      "datasourceTemplate": "github-releases"
+    },
+    {
+      "customType": "regex",
+      "managerFilePatterns": [
+        "defaults/main.yml",
+        "README.md"
+      ],
+      "matchStrings": [
+        "stalwart_cli_version:\\s*(?<quote>\")?(?<currentValue>[0-9\\.]+)\"?"
+      ],
+      "depNameTemplate": "stalwartlabs/cli",
+      "autoReplaceStringTemplate": "stalwart_cli_version: {{#if quote}}\"{{newValue}}\"{{else}}{{newValue}}{{/if}}",
       "datasourceTemplate": "github-releases"
     }
   ]
