@@ -4,6 +4,11 @@
   gather_facts: true
   vars:
     stalwart_version: "0.16.27"
+    stalwart_cli_version: "1.0.10"
+    stalwart_server_listeners:
+      - name: "http"
+        protocol: "http"
+        bind: "[::]:8080"
     stalwart_server_hostname: "mail.example.com"
     stalwart_default_domain: "example.com"
   tasks:
