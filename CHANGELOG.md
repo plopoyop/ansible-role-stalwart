@@ -6,6 +6,7 @@
 
 ## ⚙️ Dependencies
 
+- feat\(ci\)!: Update renovatebot/github-action action \(v46.3.15 → v48.0.1\) [\#127](https://github.com/plopoyop/ansible-role-stalwart/pull/127) ([plopoyop](https://github.com/plopoyop))
 - fix\(ci\): update renovatebot/github-action action \(v46.3.14 → v46.3.15\) [\#124](https://github.com/plopoyop/ansible-role-stalwart/pull/124) ([plopoyop](https://github.com/plopoyop))
 - fix\(ci\): update renovatebot/github-action action \(v46.3.13 → v46.3.14\) [\#117](https://github.com/plopoyop/ansible-role-stalwart/pull/117) ([plopoyop](https://github.com/plopoyop))
 - feat\(ci\): update jetify-com/devbox-install-action action \(v0.15.0 → v0.16.0\) [\#116](https://github.com/plopoyop/ansible-role-stalwart/pull/116) ([plopoyop](https://github.com/plopoyop))
