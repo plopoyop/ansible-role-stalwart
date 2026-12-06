@@ -115,61 +115,61 @@
         }
       }
     },
-    "git@2.56.0": {
-      "last_modified": "2026-10-20T14:23:57Z",
-      "resolved": "github:NixOS/nixpkgs/5adc50831c259f87faeb09ddf930d43597197473#git",
+    "git@2.56.1": {
+      "last_modified": "2026-12-01T11:01:33Z",
+      "resolved": "github:NixOS/nixpkgs/0239e8531fa85b5e6c75eb4bac462c20a9aae230#git",
       "source": "devbox-search",
-      "version": "2.56.0",
+      "version": "2.56.1",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/x2rk286cipgncfxh6z0kw4xbvvly4mf4-git-2.56.0",
+              "path": "/nix/store/vcnhc7pqcfswxbj5frwr24nvaqxj5hfz-git-2.56.1",
               "default": true
             },
             {
               "name": "doc",
-              "path": "/nix/store/vggqbbd16rw61nkc0fxyh6rcrhvk1lcn-git-2.56.0-doc"
+              "path": "/nix/store/w7qxn664ap2y56pms2xcj332dg0y74zm-git-2.56.1-doc"
             }
           ],
-          "store_path": "/nix/store/x2rk286cipgncfxh6z0kw4xbvvly4mf4-git-2.56.0"
+          "store_path": "/nix/store/vcnhc7pqcfswxbj5frwr24nvaqxj5hfz-git-2.56.1"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/8p1bb19zmwslpplximd5zbgyrq4l460d-git-2.56.0",
+              "path": "/nix/store/vbkvb88ygr02zxmgzpgjn4bg66kn214b-git-2.56.1",
               "default": true
             },
             {
               "name": "debug",
-              "path": "/nix/store/k7drc9x7yancg3dcknkfy8vfk91k00qv-git-2.56.0-debug"
+              "path": "/nix/store/sw4h34m9008bmihcqp327dvk26602zis-git-2.56.1-debug"
             },
             {
               "name": "doc",
-              "path": "/nix/store/v0308xxhhsv4cv7pklgd23d97f60kdhs-git-2.56.0-doc"
+              "path": "/nix/store/jhzdghsggwln76r285w3h0ikhycazfxr-git-2.56.1-doc"
             }
           ],
-          "store_path": "/nix/store/8p1bb19zmwslpplximd5zbgyrq4l460d-git-2.56.0"
+          "store_path": "/nix/store/vbkvb88ygr02zxmgzpgjn4bg66kn214b-git-2.56.1"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/2k05jnr38sryn0fnvlrmjrshxbphj3jp-git-2.56.0",
+              "path": "/nix/store/j0vn7d8954pp81bykljvav4vnd4mlwfd-git-2.56.1",
               "default": true
             },
             {
               "name": "debug",
-              "path": "/nix/store/90h1kbknq84vhkayllxjwglrcrzm6cqy-git-2.56.0-debug"
+              "path": "/nix/store/9xzfp7xzzy9s7c9vg69svbwxkfg2pdl6-git-2.56.1-debug"
             },
             {
               "name": "doc",
-              "path": "/nix/store/ncmk2y2ma16skz4cjpsvkr49hq6slc8f-git-2.56.0-doc"
+              "path": "/nix/store/1r7c6zfazg49zsr9ydc1ci00y02ajam8-git-2.56.1-doc"
             }
           ],
-          "store_path": "/nix/store/2k05jnr38sryn0fnvlrmjrshxbphj3jp-git-2.56.0"
+          "store_path": "/nix/store/j0vn7d8954pp81bykljvav4vnd4mlwfd-git-2.56.1"
         }
       }
     },
@@ -243,144 +243,144 @@
         }
       }
     },
-    "podman@6.1.4": {
-      "last_modified": "2026-11-29T13:33:18Z",
-      "resolved": "github:NixOS/nixpkgs/d9479961b0aad699cf4ab2f6b5b4d8751dabeaea#podman",
+    "podman@6.2.1": {
+      "last_modified": "2026-12-01T11:01:33Z",
+      "resolved": "github:NixOS/nixpkgs/0239e8531fa85b5e6c75eb4bac462c20a9aae230#podman",
       "source": "devbox-search",
-      "version": "6.1.4",
+      "version": "6.2.1",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/0wvw82dkjws4nx2fnq9zmdwkdcfl8van-podman-6.1.4",
+              "path": "/nix/store/vhwhpbv6qgw9g38s4wcj6787gr4r9lm8-podman-6.2.1",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/6kwcny0d7khsm62hbbda9yb8dq3da1lk-podman-6.1.4-man",
+              "path": "/nix/store/97m97pc0l3irr9aj3pj4k5x9c44d1qdc-podman-6.2.1-man",
               "default": true
             }
           ],
-          "store_path": "/nix/store/0wvw82dkjws4nx2fnq9zmdwkdcfl8van-podman-6.1.4"
+          "store_path": "/nix/store/vhwhpbv6qgw9g38s4wcj6787gr4r9lm8-podman-6.2.1"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/czflbph781mb06i3ri88539hdmbdcjbz-podman-6.1.4",
+              "path": "/nix/store/fyxfb9945af830ns98rig39z5njrrs6a-podman-6.2.1",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/xmzcgin71c9w5h44lp78zm9g4413kl8k-podman-6.1.4-man",
+              "path": "/nix/store/2ishcy8bsklsy376h3c9ix9kdrm0p8yn-podman-6.2.1-man",
               "default": true
             }
           ],
-          "store_path": "/nix/store/czflbph781mb06i3ri88539hdmbdcjbz-podman-6.1.4"
+          "store_path": "/nix/store/fyxfb9945af830ns98rig39z5njrrs6a-podman-6.2.1"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/504mzx7nz1zljvfd7yzs1rfm3j3ixsj6-podman-6.1.4",
+              "path": "/nix/store/5dy10jdz93937l5hki47vn2nlwck30p4-podman-6.2.1",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/xps8jwx6hc8i2kc8axa1vcnxilz2fhvn-podman-6.1.4-man",
+              "path": "/nix/store/gpsfq6c7381wf1rbb1bsrnjpn4lbsjrp-podman-6.2.1-man",
               "default": true
             }
           ],
-          "store_path": "/nix/store/504mzx7nz1zljvfd7yzs1rfm3j3ixsj6-podman-6.1.4"
+          "store_path": "/nix/store/5dy10jdz93937l5hki47vn2nlwck30p4-podman-6.2.1"
         }
       }
     },
-    "prek@0.5.5": {
-      "last_modified": "2026-10-28T22:04:29Z",
-      "resolved": "github:NixOS/nixpkgs/e62746b0b472753ef019baceab6f1e2e52014980#prek",
+    "prek@0.5.11": {
+      "last_modified": "2026-12-01T11:01:33Z",
+      "resolved": "github:NixOS/nixpkgs/0239e8531fa85b5e6c75eb4bac462c20a9aae230#prek",
       "source": "devbox-search",
-      "version": "0.5.5",
+      "version": "0.5.11",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/w4byqrpalqmlnj7qs75q2ddbgi09csxp-prek-0.5.5",
+              "path": "/nix/store/4lzq132f3qnvrh325s4bjm0k13mmqnp2-prek-0.5.11",
               "default": true
             }
           ],
-          "store_path": "/nix/store/w4byqrpalqmlnj7qs75q2ddbgi09csxp-prek-0.5.5"
+          "store_path": "/nix/store/4lzq132f3qnvrh325s4bjm0k13mmqnp2-prek-0.5.11"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/l0ggvqg03zd6if8h8qi39r66chdhcf04-prek-0.5.5",
+              "path": "/nix/store/v0i9vyvjw2ic9hr9ly500nji0jxcp1rp-prek-0.5.11",
               "default": true
             }
           ],
-          "store_path": "/nix/store/l0ggvqg03zd6if8h8qi39r66chdhcf04-prek-0.5.5"
+          "store_path": "/nix/store/v0i9vyvjw2ic9hr9ly500nji0jxcp1rp-prek-0.5.11"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/lccksrf23s7v70fjj57wqc4m9p3yyzqg-prek-0.5.5",
+              "path": "/nix/store/xdyz7rgsxfc1n4izdj5vg3fwljih6338-prek-0.5.11",
               "default": true
             }
           ],
-          "store_path": "/nix/store/lccksrf23s7v70fjj57wqc4m9p3yyzqg-prek-0.5.5"
+          "store_path": "/nix/store/xdyz7rgsxfc1n4izdj5vg3fwljih6338-prek-0.5.11"
         }
       }
     },
-    "python314Packages.ansible@14.4.0": {
-      "last_modified": "2026-11-07T08:52:32Z",
-      "resolved": "github:NixOS/nixpkgs/085af13c1607f4f73ab1e7a51071faf6577a7e87#python314Packages.ansible",
+    "python314Packages.ansible@14.6.0": {
+      "last_modified": "2026-12-01T11:01:33Z",
+      "resolved": "github:NixOS/nixpkgs/0239e8531fa85b5e6c75eb4bac462c20a9aae230#python314Packages.ansible",
       "source": "devbox-search",
-      "version": "14.4.0",
+      "version": "14.6.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/1sbiif5b4sk16j50gi4g529sqqx05rp0-python3.14-ansible-14.4.0",
+              "path": "/nix/store/w6hcfsbzlbj4f3j9pncj82mla21kn4b7-python3.14-ansible-14.6.0",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/y1x5iv2a0i8r2h2jpwb0zym8d61cnxg4-python3.14-ansible-14.4.0-dist"
+              "path": "/nix/store/86abhfg95bs0ifzcscxdv9z49vjgf0hx-python3.14-ansible-14.6.0-dist"
             }
           ],
-          "store_path": "/nix/store/1sbiif5b4sk16j50gi4g529sqqx05rp0-python3.14-ansible-14.4.0"
+          "store_path": "/nix/store/w6hcfsbzlbj4f3j9pncj82mla21kn4b7-python3.14-ansible-14.6.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/siy53nq8nqmzs2jd2rxl6byg8ngz7fvi-python3.14-ansible-14.4.0",
+              "path": "/nix/store/097gj7ywghlpqbw8a4dgqm2mqgipgn8d-python3.14-ansible-14.6.0",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/xjayzsgl4vjfiaw0pr0b5wfsxrc9d4vj-python3.14-ansible-14.4.0-dist"
+              "path": "/nix/store/kcvi9bzdamyias5vfla6hzsp4qwia48d-python3.14-ansible-14.6.0-dist"
             }
           ],
-          "store_path": "/nix/store/siy53nq8nqmzs2jd2rxl6byg8ngz7fvi-python3.14-ansible-14.4.0"
+          "store_path": "/nix/store/097gj7ywghlpqbw8a4dgqm2mqgipgn8d-python3.14-ansible-14.6.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/9fw71cw2wv3nxs2wf4j9bdj5gv0d1v5b-python3.14-ansible-14.4.0",
+              "path": "/nix/store/ihgm98d6vwg524g8ciqdkgfrlp3m7s3j-python3.14-ansible-14.6.0",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/25w1w2lvqfvpwc3np17y9pxsvpwrdf2m-python3.14-ansible-14.4.0-dist"
+              "path": "/nix/store/07hn5y74sf2f1wcqq9d58ariajn82lvn-python3.14-ansible-14.6.0-dist"
             }
           ],
-          "store_path": "/nix/store/9fw71cw2wv3nxs2wf4j9bdj5gv0d1v5b-python3.14-ansible-14.4.0"
+          "store_path": "/nix/store/ihgm98d6vwg524g8ciqdkgfrlp3m7s3j-python3.14-ansible-14.6.0"
         }
       }
     },

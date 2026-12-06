@@ -3,12 +3,12 @@
     "packages": [
       "ansible-doctor@8.4.4",
       "ansible-lint@25.8.2",
-      "git@2.56.0",
+      "git@2.56.1",
       "glibcLocales@2.40-66",
       "go-task@3.53.1",
-      "podman@6.1.4",
-      "prek@0.5.5",
-      "python314Packages.ansible@14.4.0",
+      "podman@6.2.1",
+      "prek@0.5.11",
+      "python314Packages.ansible@14.6.0",
       "python314Packages.molecule@26.8.0",
       "python314Packages.molecule-plugins@25.8.12",
       "python314Packages.yamllint@1.38.0"
