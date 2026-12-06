@@ -24,6 +24,7 @@
 
 **Merged pull requests:**
 
+- feat\(deps\): update devbox packages [\#123](https://github.com/plopoyop/ansible-role-stalwart/pull/123) ([plopoyop](https://github.com/plopoyop))
 - chore\(renovate\): track stalwart\_cli\_version \(stalwartlabs/cli\) [\#121](https://github.com/plopoyop/ansible-role-stalwart/pull/121) ([plopoyop](https://github.com/plopoyop))
 - feat: refuse switching the server between 0.x and 1.x without a store migration [\#120](https://github.com/plopoyop/ansible-role-stalwart/pull/120) ([plopoyop](https://github.com/plopoyop))
 - feat\(deps\): update python314packages.yamllint \(1.37.1 → 1.38.0\) [\#119](https://github.com/plopoyop/ansible-role-stalwart/pull/119) ([plopoyop](https://github.com/plopoyop))
