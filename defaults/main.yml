@@ -37,7 +37,7 @@ stalwart_store_migrated: false
 # @var stalwart_cli_version:type: string
 # @var stalwart_cli_version:description: >
 # Stalwart CLI version to install
-stalwart_cli_version: "1.0.10"
+stalwart_cli_version: 1.0.14
 
 # @var stalwart_service_state
 # @var stalwart_service_state:type: string

@@ -70,7 +70,7 @@ Stalwart CLI version to install
 #### Default value
 
 ```YAML
-stalwart_cli_version: 1.0.10
+stalwart_cli_version: 1.0.14
 ```
 
 ### stalwart_component
