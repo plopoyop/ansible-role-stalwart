@@ -1,4 +1,17 @@
 ---
+- name: "Refuse listener options renamed in Stalwart 1.x"
+  ansible.builtin.assert:
+    that:
+      - stalwart_server_listeners | selectattr('options', 'defined') | map(attribute='options')
+        | selectattr('tlsImplicit', 'defined') | list | length == 0
+    fail_msg: >-
+      The NetworkListener option 'tlsImplicit' is named 'implicitTls' since Stalwart 1.0:
+      rename it in stalwart_server_listeners.
+    quiet: true
+  when:
+    - stalwart_version | string is match('[0-9]+\\.[0-9]+\\.[0-9]+$')
+    - stalwart_version | string is ansible.builtin.version('1.0.0', '>=')
+
 - name: "Create Stalwart group"
   ansible.builtin.group:
     name: "{{ stalwart_system_group }}"

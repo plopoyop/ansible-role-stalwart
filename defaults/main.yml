@@ -14,15 +14,16 @@ stalwart_system_group: "stalwart"
 # @var stalwart_component
 # @var stalwart_component:type: string
 # @var stalwart_component:description: >
-# Stalwart component to install : stalwart / stalwart-foundationdb
-stalwart_component: "stalwart" # stalwart-foundationdb
+# Stalwart build to install. Since 1.2.0 the standard 'stalwart' build
+# also connects to FoundationDB; 'stalwart-foundationdb' no longer exists.
+stalwart_component: "stalwart"
 
 # @var stalwart_version
 # @var stalwart_version:type: string
 # @var stalwart_version:description: >
 # Stalwart server version to install. Switching an existing installation
 # between 0.x and 1.x is refused until stalwart_store_migrated is set.
-stalwart_version: "0.16.27"
+stalwart_version: "1.2.2"
 
 # @var stalwart_store_migrated
 # @var stalwart_store_migrated:type: bool
@@ -30,14 +31,14 @@ stalwart_version: "0.16.27"
 # Set to true once the data store has been migrated with stalwart-migrate
 # (0.16.27 to 1.x) or rolled back (1.x to 0.16.27), to allow the role to
 # switch the installed server between 0.x and 1.x. The migrated store must
-# be a new empty one, so stalwart_data_store must point to it.
+# be a new empty one, so stalwart_data_store must point to it. See UPGRADING.md.
 stalwart_store_migrated: false
 
 # @var stalwart_cli_version
 # @var stalwart_cli_version:type: string
 # @var stalwart_cli_version:description: >
 # Stalwart CLI version to install
-stalwart_cli_version: "1.0.10"
+stalwart_cli_version: "2.0.1"
 
 # @var stalwart_service_state
 # @var stalwart_service_state:type: string
@@ -109,7 +110,7 @@ stalwart_fallback_admin_password: "changeme!"
 # @var stalwart_server_listeners:description: >
 # Network listeners to create. Each entry maps to a NetworkListener object:
 # 'bind' accepts a single address or a list, and 'options' carries any extra
-# NetworkListener field (e.g. tlsImplicit, useTls, maxConnections).
+# NetworkListener field (e.g. implicitTls, useTls, maxConnections).
 stalwart_server_listeners:
   - name: "smtp"
     bind: "[::]:25"
@@ -121,7 +122,7 @@ stalwart_server_listeners:
     bind: "[::]:465"
     protocol: "smtp"
     options:
-      tlsImplicit: true
+      implicitTls: true
   - name: "imap"
     bind: "[::]:143"
     protocol: "imap"
@@ -129,7 +130,7 @@ stalwart_server_listeners:
     bind: "[::]:993"
     protocol: "imap"
     options:
-      tlsImplicit: true
+      implicitTls: true
   - name: "pop3"
     bind: "[::]:110"
     protocol: "pop3"
@@ -137,7 +138,7 @@ stalwart_server_listeners:
     bind: "[::]:995"
     protocol: "pop3"
     options:
-      tlsImplicit: true
+      implicitTls: true
   - name: "sieve"
     bind: "[::]:4190"
     protocol: "manageSieve"
@@ -145,7 +146,7 @@ stalwart_server_listeners:
     protocol: "http"
     bind: "[::]:443"
     options:
-      tlsImplicit: true
+      implicitTls: true
   - name: "http"
     protocol: "http"
     bind: "[::]:8080"

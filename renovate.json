@@ -3,18 +3,6 @@
   "extends": [
     "github>plopoyop/renovate-config"
   ],
-  "packageRules": [
-    {
-      "description": "Stay on CLI 1.x until the server is upgraded to 1.x",
-      "matchDatasources": [
-        "github-releases"
-      ],
-      "matchPackageNames": [
-        "stalwartlabs/cli"
-      ],
-      "allowedVersions": "<2"
-    }
-  ],
   "customManagers": [
     {
       "customType": "regex",

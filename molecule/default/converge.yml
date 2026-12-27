@@ -18,22 +18,22 @@
         bind: "[::]:465"
         protocol: "smtp"
         options:
-          tlsImplicit: true
+          implicitTls: true
       - name: "imaptls"
         bind: "[::]:993"
         protocol: "imap"
         options:
-          tlsImplicit: true
+          implicitTls: true
       - name: "pop3s"
         bind: "[::]:995"
         protocol: "pop3"
         options:
-          tlsImplicit: true
+          implicitTls: true
       - name: "https"
         protocol: "http"
         bind: "[::]:443"
         options:
-          tlsImplicit: true
+          implicitTls: true
       - name: "http"
         protocol: "http"
         bind: "[::]:8080"

@@ -37,6 +37,30 @@
           ansible.builtin.set_fact:
             stalwart_guard_format_msg: "{{ ansible_failed_result.msg }}"
 
+    - name: "Check the tlsImplicit listener option is refused on 1.x"
+      block:
+        - name: "Run the prepare tasks with a tlsImplicit listener"
+          ansible.builtin.include_role:
+            name: "plopoyop.stalwart"
+            tasks_from: "prepare.yml"
+          vars:
+            stalwart_version: "1.2.2"
+            stalwart_store_migrated: true
+            stalwart_server_listeners:
+              - name: "https"
+                protocol: "http"
+                bind: "[::]:443"
+                options:
+                  tlsImplicit: true
+
+        - name: "Record the tlsImplicit option was accepted"
+          ansible.builtin.set_fact:
+            stalwart_guard_not_triggered: true
+      rescue:
+        - name: "Record the refused listener option"
+          ansible.builtin.set_fact:
+            stalwart_listener_failed_task: "{{ ansible_failed_task.name }}"
+
     - name: "Run the prepare tasks with a 1.x version once the store is migrated"
       ansible.builtin.include_role:
         name: "plopoyop.stalwart"
@@ -51,5 +75,6 @@
           - stalwart_guard_not_triggered is not defined
           - stalwart_guard_failed_task == "Refuse to switch the server between 0.x and 1.x without a store migration"
           - "'plain X.Y.Z version' in stalwart_guard_format_msg"
+          - stalwart_listener_failed_task == "Refuse listener options renamed in Stalwart 1.x"
         success_msg: "All assertions passed!"
         fail_msg: "Some assertions failed!"
